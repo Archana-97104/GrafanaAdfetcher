@@ -1,0 +1,178 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>1/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Mar 19 14:34:14 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>55 seconds (55017 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='GrafanaSingleCase.Base.runGrafana()'><b>runGrafana</b><br>Test class: GrafanaSingleCase.Base<br>Parameters: Peacock - Production, us-west-2, ⬅️ Raw Logs - FW Ad Responses, ba7262c3-53e8-4c08-adec-42a180836308, 2025-03-17 00:00:00, 2025-03-17 23:59:59, , , , </td>
+<td><div><pre>org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: &apos;4.13.0&apos;, revision: &apos;ba948ece5b*&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.3.1&apos;, java.version: &apos;11.0.22&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3b78b6b0b3dd3a4be606edeebdacc9e6, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 134.0.6998.89, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51558}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51558/devtoo..., se:cdpVersion: 134.0.6998.89, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3b78b6b0b3dd3a4be606edeebdacc9e6
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:629)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at GrafanaSingleCase.Base.runGrafana(Base.java:65)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at GrafanaSingleCase.Testrunner.main(Testrunner.java:12)
+Caused by: java.io.UncheckedIOException: org.asynchttpclient.exception.RemotelyClosedException: Remotely closed
+	at org.openqa.selenium.remote.http.netty.NettyHttpHandler.makeCall(NettyHttpHandler.java:73)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.netty.NettyHttpHandler.execute(NettyHttpHandler.java:48)
+	at org.openqa.selenium.remote.http.netty.NettyClient.execute(NettyClient.java:96)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:188)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	... 31 more
+Caused by: org.asynchttpclient.exception.RemotelyClosedException: Remotely closed
+	at org.asynchttpclient.exception.RemotelyClosedException.INSTANCE(Unknown Source)
+... Removed 24 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1856128687", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1856128687'><pre>org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: &apos;4.13.0&apos;, revision: &apos;ba948ece5b*&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.3.1&apos;, java.version: &apos;11.0.22&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3b78b6b0b3dd3a4be606edeebdacc9e6, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 134.0.6998.89, chrome: {chromedriverVersion: 133.0.6943.53 (9a80935019b0..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51558}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51558/devtoo..., se:cdpVersion: 134.0.6998.89, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3b78b6b0b3dd3a4be606edeebdacc9e6
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:629)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
+	at GrafanaSingleCase.Base.runGrafana(Base.java:65)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at GrafanaSingleCase.Testrunner.main(Testrunner.java:12)
+Caused by: java.io.UncheckedIOException: org.asynchttpclient.exception.RemotelyClosedException: Remotely closed
+	at org.openqa.selenium.remote.http.netty.NettyHttpHandler.makeCall(NettyHttpHandler.java:73)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.netty.NettyHttpHandler.execute(NettyHttpHandler.java:48)
+	at org.openqa.selenium.remote.http.netty.NettyClient.execute(NettyClient.java:96)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:188)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	... 31 more
+Caused by: org.asynchttpclient.exception.RemotelyClosedException: Remotely closed
+	at org.asynchttpclient.exception.RemotelyClosedException.INSTANCE(Unknown Source)
+</pre></div></td>
+<td>4</td>
+<td>GrafanaSingleCase.Base@2c767a52</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='GrafanaSingleCase.Base.runGrafana()'><b>runGrafana</b><br>Test class: GrafanaSingleCase.Base<br>Parameters: Peacock - Production, us-west-2, ➡️ Raw Logs - FW Ad Requests, ba7262c3-53e8-4c08-adec-42a180836308, 2025-03-17 00:00:00, 2025-03-17 23:59:59, Teen, Premium + Teen, http://[customerId].v.fwmrm.net/ad/g/1?nw=[FW_NW]&mode=live&prof=SEE NOTE&resp=vmap1&flag=+sltp+emcr+slcb+sbid-fbad+aeti+slif+vicb+amcb+play-uapl+dtrd&csid=oneapp_desktop_computer_web_livelinear&caid=[VIDEO_ASSET_ID]&vdur=600&pvrn=[RANDOM]&vprn=[RANDOM]&metr=1031&afid=[FALLBACK_ASSET_ID]&sfid=[FALLBACK_SITESECTION_ID]&vip=[USER_IP_ADDRESS]&vcid=[MPARTICLE_ID];am_crmid_type=mParticleId&am_brand=[APP_BRAND]&gc_id=[GRACENOTE_ID]&am_pubid=[MPARTICLE_ID]&am_pub=nbcu&am_nielsen_genre=[NIELSEN_GENRE]&am_appname=oneapp&_fw_vcid2=[MPARTICLE_ID]&_fw_h_user_agent=[DEVICE_USER_AGENT]&_fw_h_referer=[REF_URL]&_fw_player_width=[PLAYER_WIDTH]&_fw_player_height=[PLAYER_HEIGHT]&_fw_nielsen_app_id=PAD3C6E72-ED61-417F-A865-3AB63FDB6197&_fw_us_privacy=[FW_PRIVACY_FLAG]&_fw_ae=[HASHED_MVPD]&_fw_cdn_provider=[CDN_NAME]&ch=[CHANNEL_NAME]&am_appv=[APP_VERSION]&am_buildv=[BUILD_VERSION]&am_sdkv=[CORESDK_VERSION]&am_playerv=[PLAYER_VERSION]&am_crmid=[MPARTICLE_ID]&am_cdn=[CDN_NAME]&am_abrspec=[ASSET_ABR_SPEC]&am_stitchersid=[STITCHER_SESSION_ID];tpos=0&slau=midroll&ptgt=a&maxd=[MAX_SLOT_DURATION]&mind=[MIN_SLOT_DURATION]&cpsq=1                    , https://stable-int-video-ads-module.ad-tech.nbcuni.com/v1/freewheel-params?accountSegment=FREE%7CUNAUTHENTICATED&adCompatibilityEncodingProfile=cmaf-hls-30fps-NBCS-Oneapp-v1&adServerContentId=6654484118824700117&appBuild=1.236.1&appName=oneapp&appBrand=nbc&appVersion=1.236.1&brand=Bravo&brightlineEnabled=false&cdnName=FASTLY&channelName=Bravo&coppaApplies=false&deviceAdvertisingTrackingConsent=true&frameAdsEnabled=false&gpp=DBABLA~BVQqAAAAAgA.QA&gppSid=7&httpReferer=https%3A%2F%2Fnbcresp-17841.qa.nbc.com%2Flive%3Fbrand%3Dbravo%26callsign%3DBRAVOHD&httpUserAgent=mozilla%2F5.0%20(macintosh%3B%20intel%20mac%20os%20x%2010_15_7)%20applewebkit%2F605.1.15%20(khtml%2C%20like%20gecko)%20version%2F18.2%20safari%2F605.1.15&isMiniPlayer=false&isPrefetch=false&mParticleId=-9169430039144776614&marqueeAdsEnabled=false&mvpdHash=5525ff59adcaac313923ab89d0a618c5&platform=safari&playerHeightPixels=1080&playerName=nbcu-web&playerVersion=v3.3.10-v101&playerWidthPixels=1920&playlistName=N%2FA&sdkName=core-video-sdk-js&sdkVersion=10.1.3&slePreRoll=false&streamType=linear&usPrivacy=1YNN&variantId=mediatailor&videoDurationInSeconds=600  </td>
+<td></td>
+<td>46</td>
+<td>GrafanaSingleCase.Base@2c767a52</td></tr>
+</table><p>
+</body>
+</html>
