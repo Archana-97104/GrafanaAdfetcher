@@ -5,11 +5,11 @@
     <classes>
       <class name="GrafanaSingleCase.Base">
         <methods>
-          <include name="setUpDriver"/>
+          <include name="tearDownSuite"/>
+          <include name="setUp1"/>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="openIndexHtmlOnce"/>
-          <include name="runGrafana" invocation-numbers="0"/>
+          <include name="runGrafana" invocation-numbers="0 1"/>
         </methods>
       </class> <!-- GrafanaSingleCase.Base -->
     </classes>

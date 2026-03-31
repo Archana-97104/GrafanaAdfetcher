@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+<testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-03-19T14:43:36 IST" name="Default suite" finished-at="2025-03-19T14:44:47 IST" duration-ms="70306">
+  <suite started-at="2026-02-19T12:51:31 IST" name="Default suite" finished-at="2026-02-19T12:53:10 IST" duration-ms="99081">
     <groups>
     </groups>
-    <test started-at="2025-03-19T14:43:36 IST" name="Default test" finished-at="2025-03-19T14:44:47 IST" duration-ms="70306">
+    <test started-at="2026-02-19T12:51:31 IST" name="Default test" finished-at="2026-02-19T12:53:10 IST" duration-ms="99081">
       <class name="GrafanaSingleCase.Base">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:43:31 IST" name="setUp" finished-at="2025-03-19T14:43:36 IST" duration-ms="5372" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:51:25 IST" name="setUp" finished-at="2026-02-19T12:51:31 IST" duration-ms="5319" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:43:36 IST" name="setUpDriver" finished-at="2025-03-19T14:43:40 IST" duration-ms="3557" status="PASS">
+        <test-method is-config="true" signature="setUp1()[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:51:31 IST" name="setUp1" finished-at="2026-02-19T12:51:34 IST" duration-ms="3516" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUpDriver -->
-        <test-method signature="runGrafana(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:43:40 IST" name="runGrafana" data-provider="DropdownData" finished-at="2025-03-19T14:43:56 IST" duration-ms="15652" status="FAIL">
+        </test-method> <!-- setUp1 -->
+        <test-method signature="runGrafana(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:51:34 IST" name="runGrafana" data-provider="DropdownData" finished-at="2026-02-19T12:52:21 IST" duration-ms="46559" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Peacock - Production]]>
+                <![CDATA[OneApp - Production]]>
               </value>
             </param>
             <param index="1">
@@ -34,77 +34,39 @@
             </param>
             <param index="3">
               <value>
-                <![CDATA[ba7262c3-53e8-4c08-adec-42a180836308]]>
+                <![CDATA[d974689c-3bbd-422b-8e4f-729f0ced314e]]>
               </value>
             </param>
             <param index="4">
               <value>
-                <![CDATA[2025-03-17 00:00:00]]>
+                <![CDATA[2026-02-19 00:00:00]]>
               </value>
             </param>
             <param index="5">
               <value>
-                <![CDATA[2025-03-17 23:59:59]]>
-              </value>
-            </param>
-            <param index="6">
-              <value>
-                <![CDATA[Teen]]>
-              </value>
-            </param>
-            <param index="7">
-              <value>
-                <![CDATA[Premium + Teen]]>
-              </value>
-            </param>
-            <param index="8">
-              <value>
-                <![CDATA[http://[customerId].v.fwmrm.net/ad/g/1?nw=[FW_NW]&mode=live&prof=SEE NOTE&resp=vmap1&flag=+sltp+emcr+slcb+sbid-fbad+aeti+slif+vicb+amcb+play-uapl+dtrd&csid=oneapp_desktop_computer_web_livelinear&caid=[VIDEO_ASSET_ID]&vdur=600&pvrn=[RANDOM]&vprn=[RANDOM]&metr=1031&afid=[FALLBACK_ASSET_ID]&sfid=[FALLBACK_SITESECTION_ID]&vip=[USER_IP_ADDRESS]&vcid=[MPARTICLE_ID];am_crmid_type=mParticleId&am_brand=[APP_BRAND]&gc_id=[GRACENOTE_ID]&am_pubid=[MPARTICLE_ID]&am_pub=nbcu&am_nielsen_genre=[NIELSEN_GENRE]&am_appname=oneapp&_fw_vcid2=[MPARTICLE_ID]&_fw_h_user_agent=[DEVICE_USER_AGENT]&_fw_h_referer=[REF_URL]&_fw_player_width=[PLAYER_WIDTH]&_fw_player_height=[PLAYER_HEIGHT]&_fw_nielsen_app_id=PAD3C6E72-ED61-417F-A865-3AB63FDB6197&_fw_us_privacy=[FW_PRIVACY_FLAG]&_fw_ae=[HASHED_MVPD]&_fw_cdn_provider=[CDN_NAME]&ch=[CHANNEL_NAME]&am_appv=[APP_VERSION]&am_buildv=[BUILD_VERSION]&am_sdkv=[CORESDK_VERSION]&am_playerv=[PLAYER_VERSION]&am_crmid=[MPARTICLE_ID]&am_cdn=[CDN_NAME]&am_abrspec=[ASSET_ABR_SPEC]&am_stitchersid=[STITCHER_SESSION_ID];tpos=0&slau=midroll&ptgt=a&maxd=[MAX_SLOT_DURATION]&mind=[MIN_SLOT_DURATION]&cpsq=1                    ]]>
-              </value>
-            </param>
-            <param index="9">
-              <value>
-                <![CDATA[https://stable-int-video-ads-module.ad-tech.nbcuni.com/v1/freewheel-params?accountSegment=FREE%7CUNAUTHENTICATED&adCompatibilityEncodingProfile=cmaf-hls-30fps-NBCS-Oneapp-v1&adServerContentId=6654484118824700117&appBuild=1.236.1&appName=oneapp&appBrand=nbc&appVersion=1.236.1&brand=Bravo&brightlineEnabled=false&cdnName=FASTLY&channelName=Bravo&coppaApplies=false&deviceAdvertisingTrackingConsent=true&frameAdsEnabled=false&gpp=DBABLA~BVQqAAAAAgA.QA&gppSid=7&httpReferer=https%3A%2F%2Fnbcresp-17841.qa.nbc.com%2Flive%3Fbrand%3Dbravo%26callsign%3DBRAVOHD&httpUserAgent=mozilla%2F5.0%20(macintosh%3B%20intel%20mac%20os%20x%2010_15_7)%20applewebkit%2F605.1.15%20(khtml%2C%20like%20gecko)%20version%2F18.2%20safari%2F605.1.15&isMiniPlayer=false&isPrefetch=false&mParticleId=-9169430039144776614&marqueeAdsEnabled=false&mvpdHash=5525ff59adcaac313923ab89d0a618c5&platform=safari&playerHeightPixels=1080&playerName=nbcu-web&playerVersion=v3.3.10-v101&playerWidthPixels=1920&playlistName=N%2FA&sdkName=core-video-sdk-js&sdkVersion=10.1.3&slePreRoll=false&streamType=linear&usPrivacy=1YNN&variantId=mediatailor&videoDurationInSeconds=600  ]]>
+                <![CDATA[2026-02-19  23:59:59]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchElementException">
+          <exception class="org.openqa.selenium.TimeoutException">
             <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='css-1ueg5w']//span[1]"}
-  (Session info: chrome=134.0.6998.89)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //input[@aria-label='Time Range from field'] (tried for 30 second(s) with 500 milliseconds interval)
 Build info: version: '4.13.0', revision: 'ba948ece5b*'
-System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.3.1', java.version: '21.0.5'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '21.0.5'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b33a4c381179bb7f2d9b3f71fd2324aa, findElement {using=xpath, value=//span[@class='css-1ueg5w']//span[1]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 134.0.6998.89, chrome: {chromedriverVersion: 134.0.6998.88 (7e3d5c978c6d..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52609}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:52609/devtoo..., se:cdpVersion: 134.0.6998.89, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: b33a4c381179bb7f2d9b3f71fd2324aa]]>
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64848}, goog:processID: 33406, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:64848/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 11311e2f4ac608cf4c36e1f5daa37e59]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='css-1ueg5w']//span[1]"}
-  (Session info: chrome=134.0.6998.89)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@aria-label='Time Range from field'] (tried for 30 second(s) with 500 milliseconds interval)
 Build info: version: '4.13.0', revision: 'ba948ece5b*'
-System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.3.1', java.version: '21.0.5'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '21.0.5'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b33a4c381179bb7f2d9b3f71fd2324aa, findElement {using=xpath, value=//span[@class='css-1ueg5w']//span[1]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 134.0.6998.89, chrome: {chromedriverVersion: 134.0.6998.88 (7e3d5c978c6d..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52609}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:52609/devtoo..., se:cdpVersion: 134.0.6998.89, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: b33a4c381179bb7f2d9b3f71fd2324aa
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:359)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:353)
-at GrafanaSingleCase.Base.runGrafana(Base.java:65)
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64848}, goog:processID: 33406, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:64848/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 11311e2f4ac608cf4c36e1f5daa37e59
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at GrafanaSingleCase.Base.runGrafana(Base.java:103)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
@@ -133,23 +95,23 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runGrafana -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:43:56 IST" name="tearDown" finished-at="2025-03-19T14:43:56 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:52:21 IST" name="tearDown" finished-at="2026-02-19T12:52:21 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:43:56 IST" name="setUpDriver" finished-at="2025-03-19T14:43:56 IST" duration-ms="891" status="PASS">
+        <test-method is-config="true" signature="setUp1()[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:52:21 IST" name="setUp1" finished-at="2026-02-19T12:52:23 IST" duration-ms="1866" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUpDriver -->
-        <test-method signature="runGrafana(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:43:56 IST" name="runGrafana" data-provider="DropdownData" finished-at="2025-03-19T14:44:47 IST" duration-ms="50177" status="PASS">
+        </test-method> <!-- setUp1 -->
+        <test-method signature="runGrafana(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:52:23 IST" name="runGrafana" data-provider="DropdownData" finished-at="2026-02-19T12:53:10 IST" duration-ms="47063" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Peacock - Production]]>
+                <![CDATA[OneApp - Production]]>
               </value>
             </param>
             <param index="1">
@@ -164,58 +126,110 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             </param>
             <param index="3">
               <value>
-                <![CDATA[ba7262c3-53e8-4c08-adec-42a180836308]]>
+                <![CDATA[d974689c-3bbd-422b-8e4f-729f0ced314e]]>
               </value>
             </param>
             <param index="4">
               <value>
-                <![CDATA[2025-03-17 00:00:00]]>
+                <![CDATA[2026-02-19 00:00:00]]>
               </value>
             </param>
             <param index="5">
               <value>
-                <![CDATA[2025-03-17 23:59:59]]>
-              </value>
-            </param>
-            <param index="6">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="7">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="8">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="9">
-              <value>
-                <![CDATA[]]>
+                <![CDATA[2026-02-19  23:59:59]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //input[@aria-label='Time Range from field'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65120}, goog:processID: 33477, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65120/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a20044c0898407ade52f980fcd0562d5]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //input[@aria-label='Time Range from field'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6.1', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: /var/folders/j8/wybkz4_d6js...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65120}, goog:processID: 33477, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65120/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a20044c0898407ade52f980fcd0562d5
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at GrafanaSingleCase.Base.runGrafana(Base.java:103)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runGrafana -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:44:47 IST" name="tearDown" finished-at="2025-03-19T14:44:47 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:53:10 IST" name="tearDown" finished-at="2026-02-19T12:53:10 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openIndexHtmlOnce(org.testng.ITestContext)[pri:0, instance:GrafanaSingleCase.Base@36bc55de]" started-at="2025-03-19T14:44:47 IST" name="openIndexHtmlOnce" finished-at="2025-03-19T14:44:47 IST" duration-ms="1" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@5a7df831]]>
-              </value>
-            </param>
-          </params>
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:GrafanaSingleCase.Base@2d7275fc]" started-at="2026-02-19T12:53:15 IST" name="tearDownSuite" finished-at="2026-02-19T12:53:15 IST" duration-ms="2" status="FAIL">
+          <exception class="java.io.FileNotFoundException">
+            <message>
+              <![CDATA[/Users/604550803/Downloads/Grafana/Data/console_output.xlsx (No such file or directory)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.FileNotFoundException: /Users/604550803/Downloads/Grafana/Data/console_output.xlsx (No such file or directory)
+at java.base/java.io.FileOutputStream.open0(Native Method)
+at java.base/java.io.FileOutputStream.open(FileOutputStream.java:289)
+at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:230)
+at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:118)
+at GrafanaSingleCase.Base.tearDownSuite(Base.java:181)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:62)
+at org.testng.internal.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:385)
+at org.testng.internal.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:321)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:344)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.FileNotFoundException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- openIndexHtmlOnce -->
+        </test-method> <!-- tearDownSuite -->
       </class> <!-- GrafanaSingleCase.Base -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
